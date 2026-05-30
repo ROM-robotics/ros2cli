@@ -52,6 +52,9 @@ The package provides the topic command for the ROS 2 command line tools.""",
             'list = ros2topic.verb.list:ListVerb',
             'pub = ros2topic.verb.pub:PubVerb',
             'type = ros2topic.verb.type:TypeVerb',
+            'subscribers_list = ros2topic.verb.subscribers_list:SubscribersListVerb',
+            'publishers_list = ros2topic.verb.publishers_list:PublishersListVerb',
+            'leaf_topics_list = ros2topic.verb.leaf_topics_list:LeafTopicsListVerb',
         ],
     }
 )
